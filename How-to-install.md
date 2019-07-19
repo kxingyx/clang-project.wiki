@@ -2,8 +2,8 @@
 ## LLVM&clang简介
 LLVM是一组编译工具链的工具集合，LLVM不是谁的缩写，其中的VM与virtual machine也没有关系，LLVM本身就是一个名称。
 clang（读音/klaNG/，音同*可浪*）是[LLVM](http://llvm.org/)的一个子项目(sub-project), 是一个[C系语言](https://en.wikipedia.org/wiki/List_of_C-family_programming_languages)的[编译前端](https://en.wikipedia.org/wiki/Compiler#Front_end)，同时clang提供了以下三种面向开发者的扩展方式：
-- C Library libclang ，libclang是一套稳定的(stable)但对AST控制不够全面
-- C++ Library libtooling，libtooling是一套对AST控制全面但却不够稳定的C++ API，不稳定指的是无前后兼容保证，接口经常变化（包括函数名称、函数参数列表）
+- C Library libclang ，libclang是一套稳定的(stable)但对AST控制不够全面的C Libray
+- C++ Library libtooling，libtooling是一套对AST控制全面但却不够稳定的C++ Library，不稳定指的是无前后兼容保证，接口经常变化（包括函数名称、函数参数列表）
 - plugin， C++接口，主要针对单次编译的单个文件，比如可用于实现一个自定义风格的代码检查工具
 
 不同的业务目标，可以在以上三种做出选择，本系列最终目的是完成中大型项目的代码索引，所以选择基于libtooling进行开发。
