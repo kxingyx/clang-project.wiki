@@ -33,18 +33,20 @@ mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/extra
 
 
 编译前空间:
->$ df -h
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/vda1        20G  5.0G   14G  28% /
-tmpfs           7.8G   11M  7.8G   1% /dev/shm
+> $ df -h  
+Filesystem      Size  Used Avail Use% Mounted on  
+/dev/vda1        20G  5.0G   14G  28% /  
+tmpfs           7.8G   11M  7.8G   1% /dev/shm  
 /dev/vdb        233G  8.6G  212G   4% /home
 
+
 编译后剩余空间:
->$ df -h
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/vda1        20G  5.0G   14G  28% /
-tmpfs           7.8G   11M  7.8G   1% /dev/shm
-/dev/vdb        233G   82G  139G  38% /home
+> $ df -h  
+Filesystem      Size  Used Avail Use% Mounted on  
+/dev/vda1        20G  5.0G   14G  28% /  
+tmpfs           7.8G   11M  7.8G   1% /dev/shm  
+/dev/vdb        233G   82G  139G  38% /home  
+
 
 粗略的空间估算,  由于进行的是LLVM全系列编译，硬盘消耗约80G, 如没有如此多的空间，可根据需要只编译某一部分，比如 在cmake build时，仅执行`make clang`。
 
