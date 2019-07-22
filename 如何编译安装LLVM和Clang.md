@@ -26,7 +26,7 @@ mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/tools/extra
 使用`ln -s TARGET LINK`的方式建立两个软链也可达到类似的收益。
 
 > 除此之外，[官方](https://clang.llvm.org/get_started.html)提供了cmake 宏 LLVM_ENABLE_PROJECTS， 比如期望编译clang
-可以将clang解压至 `${LLVM_SRC_ROOT}/..`, 命名为clang， CLANG_TOOLS_EXTRA_ROOT也解压到llvm src的平级目录，命名为clang-tools-extra。 这时， LLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD 会被设置成ON，然后`cmake -DLLVM_ENABLE_PROJECTS=clang -G "Unix Makefiles" .. && make clang && make clangd`
+可以将clang解压至 `${LLVM_SRC_ROOT}/..`, 命名为clang， CLANG_TOOLS_EXTRA_ROOT也解压到llvm src的平级目录，命名为clang-tools-extra。 然后`cmake -DLLVM_ENABLE_PROJECTS=clang -G "Unix Makefiles" .. `, 这时， LLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD 会被设置成ON，继续编译即可: ` make clang && make clangd`
 
 
 ### 编译安装
