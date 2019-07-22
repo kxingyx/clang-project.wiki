@@ -70,5 +70,8 @@ InstalledDir: /home/M23/local/llvm/bin
 >$ llvm-config --cxxflags
 -I/home/M23/local/llvm/include -std=c++11  -fno-exceptions -fno-rtti -D_GNU_SOURCE -D_DEBUG -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
 
+在上面的步骤中，我们还下载了clang-tools-extra， 如果需要编译clangd等extra-tool， 则需要在cmake调用中增加 `-DLLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD=ON`, 然后 make clangd即可。
+
 
 至此，我们成功安装了clang开发所需的基础环境。
+
