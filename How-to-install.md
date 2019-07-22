@@ -24,8 +24,6 @@ mv ${CLANG_SRC_ROOT} ${LLVM_SRC_ROOT}/tools/clang
 mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/tools/extra
 ```
 如果期望源码位置不变，也可以使用`ln -s TARGET LINK`的方式建立两个软链。
-调整后，执行`cd ${LLVM_SRC_ROOT}/tools && tree -d -L 2`, 应得到如下的目录树
-![目录树](https://upload-images.jianshu.io/upload_images/1976071-d60ea70c21b5ec12.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ### 编译安装
 ### 先决条件
