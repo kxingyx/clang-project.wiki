@@ -27,8 +27,8 @@ mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/tools/extra
 
 > 除了上面的方式，[官方](https://clang.llvm.org/get_started.html)提供了cmake 宏 LLVM_ENABLE_PROJECTS，可以不降clang等源码目录移动到llvm下:
 > 1. 将clang解压至 `${LLVM_SRC_ROOT}/..`，即llvm-src的平级目录, 命名为clang
-2. 将extra-tool也解压到llvm平级目录，命名为clang-tools-extra
-3. 执行`cmake -DLLVM_ENABLE_PROJECTS=clang -G "Unix Makefiles" .. `, 这时， LLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD 会被设置成ON，继续编译: ` make clang && make clangd`。 
+> 2. 将extra-tool也解压到llvm平级目录，命名为clang-tools-extra
+> 3. 执行`cmake -DLLVM_ENABLE_PROJECTS=clang -G "Unix Makefiles" .. `, 这时， LLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD 会被设置成ON，继续编译: ` make clang && make clangd`。 
 
 
 ### 编译安装
