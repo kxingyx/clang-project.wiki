@@ -24,7 +24,7 @@
 
 
 
-正如[clang安装](http://wiki.baidu.com/pages/viewpage.action?pageId=854958013)中所提到的，有三种使用clang的手段，本章介绍的是如何使用libclang、libtooling、clangd对一个可编译的cpp代码进行索引。
+正如[clang安装](https://github.com/kxingyx/clang-project/wiki/%E5%A6%82%E4%BD%95%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85LLVM%E5%92%8CClang)中所提到的，有三种使用clang的手段，本章介绍的是如何使用libclang、libtooling、clangd对一个可编译的cpp代码进行索引。
 。下面分别介绍
 
 
@@ -40,10 +40,7 @@ clang是一个很棒的生态，源码中提供了一个基于libclang的indexer
 
 
 
-我们将代码[c-index-test.c](https://github.com/llvm-mirror/clang/blob/master/tools/c-index-test/c-index-test.c) 和 [core_main.cpp](https://github.com/llvm-mirror/clang/blob/master/tools/c-index-test/core_main.cpp)下载到本地workspace下。
-比如我的<br>
- ![workspace](http://wiki.baidu.com/download/attachments/855089710/image2019-7-31_15-47-10.png?version=1&modificationDate=1564559230966&api=v2)
-<br>
+我们将代码[c-index-test.c](https://github.com/llvm-mirror/clang/blob/master/tools/c-index-test/c-index-test.c) 和 [core_main.cpp](https://github.com/llvm-mirror/clang/blob/master/tools/c-index-test/core_main.cpp)下载到本地workspace下，
 然后, 重头戏就是如何写这个makefile， 先直接公布答案，然后逐条讲解。
 ```shell
 cmake_minimum_required (VERSION 3.4.3)
