@@ -68,11 +68,11 @@ message("Clang_INCLUDES=${CLANG_INCLUDE_DIRS}")
 
 
 link_directories(${LLVM_LIBRARY_DIR})
-link_directories(/home/codesearch/local/libxml2/lib/)
-link_directories(/home/codesearch/.jumbo/lib/)
+link_directories(/home/xxx/local/libxml2/lib/)
+link_directories(/home/xxxx/lib/)
 
 include_directories(${LLVM_INCLUDE_DIRS})
-include_directories(/home/codesearch/local/libxml2/include/libxml2)
+include_directories(/home/xxx/local/libxml2/include/libxml2)
 add_definitions(${LLVM_DEFINITIONS})
 message("llvm-def:${LLVM_DEFINITIONS}")
 
