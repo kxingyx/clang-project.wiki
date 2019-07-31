@@ -25,7 +25,7 @@
 
 
 正如[clang安装](https://github.com/kxingyx/clang-project/wiki/%E5%A6%82%E4%BD%95%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85LLVM%E5%92%8CClang)中所提到的，有三种使用clang的手段，本章介绍的是如何使用libclang、libtooling、clangd对一个可编译的cpp代码进行索引。
-。下面分别介绍
+
 
 
 
