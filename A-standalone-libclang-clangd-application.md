@@ -106,7 +106,7 @@ z rt dl tinfo pthread m xml2
  *  `add_definitions`是cmake内置的函数，等价于Makefile中的-D，增加的两个参数含义follow官方，具体含义可以搜索得知，不过多解释。<br><br>
  *  `set`是cmake内置的，这里设置了`CMAKE_CXX_FLAGS`，等价于Makefile中的CXX_FLAGS, 新增的几个参数含义，可以搜索得知，不过多解释。<br><br>
  *  `message`中的内容为执行`cmake `时的调试信息， 这里主要用于人肉调试是否使用了正确的版本、变量<br><br>
- *  `link_directories`，cmake内置，指定了链接库的路径，类似makefile中的`-L`选项，由于依赖了libxml2，且公司jumbo默认安装的版本略低，所以指定了一个自定义安装的地址<br><br>
+ *  `link_directories`，cmake内置，指定了链接库的路径，类似makefile中的`-L`选项，由于依赖了libxml2，且我当前机器默认安装的版本略低，所以指定了一个自定义安装的地址<br><br>
  *  `include_directories`，cmake内置，指定了头文件路径，类似makefile中的`-I`选项<br><br>
  * `set_property`， cmake内置，其作用主要是因为本工程中一个是.c 文件，一个是.cpp文件，这里真的.c文件，需要指定一下<br><br>
  * `add_executable`也是cmake内置，相当于BCLOUD的Application标签<br><br>
