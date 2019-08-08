@@ -34,6 +34,7 @@ mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/tools/extra
 ### 编译安装
 ### 先决条件
 >最新的LLVM需要CMake. Version 3.4.3，下文假设合适版本的cmake已经正确安装，此外编译LLVM，最好磁盘剩余80G以上空间。
+// 2019-08-08 更新， 编译clang也非常的耗内存， 最好确保内存+swap 大于16G， 否则会报ld terminated with signal 9 [killed]
 
 
 编译前空间:
