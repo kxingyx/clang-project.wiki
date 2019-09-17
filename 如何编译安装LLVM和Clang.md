@@ -29,7 +29,7 @@ mv ${CLANG_TOOLS_EXTRA_ROOT} ${LLVM_SRC_ROOT}/tools/clang/tools/extra
 > 1. 将clang解压至 `${LLVM_SRC_ROOT}/..`，即llvm-src的平级目录, 命名为clang
 > 2. 将extra-tool也解压到llvm平级目录，命名为clang-tools-extra
 > 3. 在${LLVM_SRC_ROOT}/build下，`cmake -DCMAKE_INSTALL_PREFIX=/your/path/to/llvm/  -DLLVM_ENABLE_PROJECTS=clang -G "Unix Makefiles" ..`, 这时， LLVM_TOOL_CLANG_TOOLS_EXTRA_BUILD 会被设置成ON，继续编译: ` make clang && make clangd`, 如需安装，则另外调用`make install`。 
-** 9.0 release： `cmake -DCMAKE_INSTALL_PREFIX=/home/codesearch/local/llvm -DLLVM_ENABLE_PROJECTS="clang;clang-tools-extra"  -G "Unix Makefiles" ..` 之后，可以make clangd  **
+** 9.0 release： `cmake -DCMAKE_INSTALL_PREFIX=/home/xxx/local/llvm -DLLVM_ENABLE_PROJECTS="clang;clang-tools-extra"  -G "Unix Makefiles" ..` 之后，可以make clangd  **
 
 ### 编译安装
 ### 先决条件
